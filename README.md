@@ -46,7 +46,7 @@ Motion codes: `1` forward, `2` counterclockwise, `3` clockwise, `4` backward.
 ## Team
 
 Group 16:
-
+- Amani Ghoumrani 
 - Yazan Kayali
 - Lidia Loubar
 
